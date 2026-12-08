@@ -383,7 +383,7 @@ def fig_uv():
     right = f"{ox + 80},{oy + 80} {ox + 160},{oy + 40} {ox + 160},{oy + 130} {ox + 80},{oy + 170}"
     for p, c in ((top, "#bbf7d0"), (left, "#bfdbfe"), (right, "#fde68a")):
         body.append(f'<polygon points="{p}" fill="{c}" stroke="{INK}" stroke-width="2"/>')
-    body.append(line(ox + 80, oy + 80, ox + 80, oy + 170, RED, 4))
+    body.append(line(ox, oy + 40, ox + 80, oy + 80, RED, 4))
     body.append(text(ox + 80, oy + 200, "3D cube (red = a cut seam)", 12, MUTED))
     body.append(line(230, 150, 320, 150, BLUE, 2.5, "blue"))
     body.append(text(275, 138, "unwrap", 13, BLUE))
@@ -395,6 +395,9 @@ def fig_uv():
              (3, 1, "#e9d5ff"), (1, 2, "#fed7aa")]
     for i, j, col in faces:
         body.append(f'<rect x="{ux + i * c}" y="{uy + 30 + j * c}" width="{c}" height="{c}" fill="{col}" stroke="{INK}" stroke-width="1.5"/>')
+    # mark the two split edges corresponding to the green/blue cut seam
+    body.append(line(ux, uy + 30 + c, ux + c, uy + 30 + c, RED, 3))
+    body.append(line(ux + c, uy + 30, ux + c, uy + 30 + c, RED, 3))
     body.append(text(ux, uy + s + 18, "(0,0)", 11, MUTED, "start"))
     body.append(text(ux + s, uy - 6, "(1,1)", 11, MUTED, "end"))
     body.append(text(ux + s / 2, uy + s + 36, "UV map: the texture image lives in this square", 12, MUTED))
