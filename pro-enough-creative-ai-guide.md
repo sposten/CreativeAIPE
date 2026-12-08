@@ -609,7 +609,7 @@ To wrap a 2D texture image around a 3D surface, each face needs **UV coordinates
 
 *Figure 8. UV unwrapping flattens the surface so a 2D image can be painted onto it.*
 
-> **Try It Yourself (10 mins):** In Blender, add a UV sphere (Add > Mesh > UV Sphere). Turn on the Statistics overlay (Overlays menu > Statistics) to see the face count. In the "Adjust Last Operation" panel, change Segments from 32 to 8 and watch the silhouette and face count change. Then tab into Edit Mode and use Mesh > Normals > Flip to see what an inside-out face looks like with Face Orientation overlay on (blue = outside, red = inside).
+> **Try It Yourself (10 mins):** In Blender, add a UV sphere (Add > Mesh > UV Sphere). Turn on the Statistics overlay (Overlays menu > Statistics) to see the face count. In the "Adjust Last Operation" panel, change Segments from 32 to 8 and watch the silhouette and face count change. Then tab into Edit Mode and use Mesh > Normals > Flip to see what an inside-out face looks like with Face Orientation overlay on (in Blender 4.4 and 5.x, normal outward faces stay uncolored and only flipped inward faces turn red; older versions tinted outward faces blue).
 
 ---
 
@@ -915,7 +915,7 @@ flowchart TD
 2. **Join:** select all mesh pieces, Object > Join (Ctrl+J) if they should be one object. Delete empties you don't need.
 3. **Apply transforms:** Object > Apply > All Transforms (Ctrl+A). The object's scale should now read 1.0 in the sidebar (N > Item).
 4. **Merge duplicate vertices:** Tab into Edit Mode, select all (A), Mesh > Clean Up > Merge by Distance. Generators and format conversions often split vertices along UV seams; merging reconnects the surface (UVs survive).
-5. **Fix normals:** still in Edit Mode, Mesh > Normals > Recalculate Outside (Shift+N). Turn on Overlays > Face Orientation: blue is outside, red is inside. A red patch on the outside is a flipped face.
+5. **Fix normals:** still in Edit Mode, Mesh > Normals > Recalculate Outside (Shift+N). Turn on Overlays > Face Orientation: in Blender 4.4+, outward faces keep their normal color and only inward faces turn red (older versions tinted outward faces blue). A red patch on the outside is a flipped face.
 6. **Remove debris:** Mesh > Clean Up > Delete Loose removes stray vertices and edges. For tiny floating islands, select one face of the main body, press Ctrl+L to select everything connected, invert (Ctrl+I), and look at what's left before deleting it.
 7. **Find holes and bad edges:** Select > Select All by Trait > Non Manifold. Anything highlighted is a hole edge, an edge shared by too many faces, or a stray vertex. Small holes: Mesh > Clean Up > Fill Holes, or select the boundary loop and press F.
 8. **Reduce polycount:** add a **Decimate** modifier (Collapse, ratio below 1.0) and watch the face count in the Statistics overlay, or a **Remesh** modifier in Voxel mode for printing (it rebuilds a watertight surface but discards UVs and textures).
@@ -1920,7 +1920,7 @@ Print this section and keep it next to your keyboard. Section numbers point back
 ### F
 
 - **Face:** A polygon (triangle, quad or n-gon) in a mesh.
-- **Face Orientation:** A Blender overlay showing outward faces in blue and inward faces in red.
+- **Face Orientation:** A Blender overlay that highlights inward (flipped) faces in red while leaving outward faces uncolored (in Blender 4.4 and 5.x; older versions tinted outward faces blue).
 - **FBX (Filmbox):** Autodesk's 3D format, widely used for rigged and animated models in game engines.
 - **FDM (Fused Deposition Modeling):** 3D printing by extruding melted plastic filament.
 - **Firefly:** Adobe's family of generative image tools.
