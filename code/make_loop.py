@@ -10,6 +10,7 @@ the end back to the start doesn't click.
 Input: 16-bit PCM WAV (export WAV from Suno or your DAW). Output: same format.
 """
 import argparse
+from pathlib import Path
 import wave
 
 import numpy as np
@@ -25,8 +26,10 @@ def read_wav(path):
 
 
 def write_wav(path, rate, x):
+    out = Path(path)
+    out.parent.mkdir(parents=True, exist_ok=True)
     pcm = (np.clip(x, -1, 1) * 32767).astype("<i2")
-    with wave.open(str(path), "wb") as w:
+    with wave.open(str(out), "wb") as w:
         w.setnchannels(x.shape[1])
         w.setsampwidth(2)
         w.setframerate(rate)
@@ -59,6 +62,8 @@ def main():
     a = ap.parse_args()
     if a.demo:
         return demo(a.src)
+    if not a.dst:
+        ap.error("the following arguments are required: dst (unless --demo is used)")
 
     rate, x = read_wav(a.src)
     loop_len = int(round(a.bars * 4 * 60 / a.bpm * rate))   # samples in N bars of 4/4
