@@ -999,7 +999,7 @@ For an 80 mm figurine, both work. Resin gives crisper details on small faces; FD
 4. **Real size:** set the height in millimeters (or export meters × 1000, as the cleanup script does) and confirm the dimensions in the slicer.
 5. **Hollow for resin:** a solid resin figure wastes resin and can crack; slicers can hollow it to a shell (1.5–2 mm is common) but then you **must add drain holes** near the build-plate side so trapped resin can escape and suction doesn't pull the print off.
 
-![Left, FDM: a round figure on the build plate with a 45-degree slope that needs no support and a horizontal arm held up by supports. Right, resin: a hollowed shell hanging upside down from the build plate on supports, with a drain hole near the plate side](figures/fig07_printing.svg)
+![Left, FDM: a round figure on the build plate with a 45-degree overhang that needs no support and a horizontal arm held up by supports. Right, resin: a hollowed shell hanging upside down from the build plate on supports, with a drain hole near the plate side](figures/fig07_printing.svg)
 
 *Figure 13. FDM prints bottom-up and needs support under overhangs past about 45°; resin prints upside down, tilted, hollowed, with drain holes.*
 
