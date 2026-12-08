@@ -725,7 +725,7 @@ Meshy 7.5 also offers an "Add Low-Poly" option that returns a high-poly mesh and
 
 | Plan | Price (monthly) | Credits per month | License on outputs |
 | --- | --- | --- | --- |
-| Free | \$0 | 100 | **CC BY 4.0**: commercial use allowed *with attribution*; Meshy describes you as owning the output |
+| Free | \$0 | 100 | **CC BY 4.0**: Meshy owns free-tier outputs and licenses them to you under CC BY 4.0 (commercial use allowed *with attribution*) |
 | Pro | about \$20 | 1,000 | Private, customer-owned, full commercial use |
 | Premium | about \$40 | 3,000 | Same |
 | Ultra | about \$100 | 8,000 | Same |
