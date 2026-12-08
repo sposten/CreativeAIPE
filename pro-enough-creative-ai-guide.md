@@ -642,7 +642,7 @@ Generators often learn from images that contain lighting, so the base color can 
 
 Textures are usually square powers of two: 1024 (1K), 2048 (2K), 4096 (4K), sometimes 8K. 2K is plenty for most game characters and web models; 4K+ is for close-up renders. Every doubling quadruples memory. For a print, textures don't matter at all unless you print in full color (Section 23).
 
-> **Try It Yourself (10 mins):** Download any free PBR material from a site that publishes under a public-domain-style license (Poly Haven is a good one). In Blender, use Shading > Add > Texture > Image Texture for each map and connect them to the Principled BSDF's Base Color, Roughness, Metallic and Normal (via a Normal Map node, with the image's Color Space set to Non-Color). Swap the roughness image for pure white and see what changes.
+> **Try It Yourself (10 mins):** Download any free PBR material from a site that publishes under a public-domain-style license (Poly Haven is a good one; pick the OpenGL `nor_gl` normal map if both OpenGL and DirectX are included, since Blender uses OpenGL). In Blender, use Shading > Add > Texture > Image Texture for each map and connect them to the Principled BSDF's Base Color (keep Color Space on **sRGB**), Roughness, Metallic and Normal (via a Normal Map node)—setting **Color Space to Non-Color** on Roughness, Metallic and Normal so Blender doesn't apply color gamma correction to data maps. Swap the roughness image for pure white and see what changes.
 
 ---
 
