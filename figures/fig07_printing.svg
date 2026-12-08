@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 295" width="740" height="295" role="img" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<defs><marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L10 5 L0 9 z" fill="#0f172a"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L10 5 L0 9 z" fill="#2563eb"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L10 5 L0 9 z" fill="#dc2626"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L10 5 L0 9 z" fill="#16a34a"/></marker><marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L10 5 L0 9 z" fill="#d97706"/></marker></defs>
+<rect width="740" height="295" fill="#ffffff"/>
+<text x="230" y="26" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="bold">FDM (filament)</text>
+<line x1="10" y1="250" x2="380" y2="250" stroke="#0f172a" stroke-width="4"/>
+<text x="230" y="270" font-size="11" fill="#475569" text-anchor="middle" font-weight="normal">build plate</text>
+<circle cx="230" cy="160" r="70" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<rect x="185" y="222" width="30" height="28" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<rect x="245" y="222" width="30" height="28" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<rect x="292" y="140" width="70" height="18" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<line x1="304" y1="160" x2="304" y2="248" stroke="#d97706" stroke-width="2" stroke-dasharray="3 3"/>
+<line x1="316" y1="160" x2="316" y2="248" stroke="#d97706" stroke-width="2" stroke-dasharray="3 3"/>
+<line x1="328" y1="160" x2="328" y2="248" stroke="#d97706" stroke-width="2" stroke-dasharray="3 3"/>
+<line x1="340" y1="160" x2="340" y2="248" stroke="#d97706" stroke-width="2" stroke-dasharray="3 3"/>
+<line x1="352" y1="160" x2="352" y2="248" stroke="#d97706" stroke-width="2" stroke-dasharray="3 3"/>
+<text x="328" y="128" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="normal">overhang</text>
+<text x="328" y="275" font-size="12" fill="#d97706" text-anchor="middle" font-weight="normal">supports</text>
+<polygon points="12,248 92,248 92,168" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="12" y="132" font-size="11" fill="#16a34a" text-anchor="start" font-weight="normal">slopes up to ~45°</text>
+<text x="12" y="146" font-size="11" fill="#16a34a" text-anchor="start" font-weight="normal">print without</text>
+<text x="12" y="160" font-size="11" fill="#16a34a" text-anchor="start" font-weight="normal">supports</text>
+<circle cx="230" cy="160" r="58" fill="none" stroke="#2563eb" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="230" y="158" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal">wall</text>
+<text x="230" y="173" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="normal">thickness</text>
+<text x="580" y="26" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="bold">Resin (MSLA), upside down</text>
+<line x1="440" y1="50" x2="720" y2="50" stroke="#0f172a" stroke-width="4"/>
+<text x="580" y="44" font-size="11" fill="#475569" text-anchor="middle" font-weight="normal">build plate (the part hangs below it)</text>
+<line x1="551.2" y1="52" x2="532" y2="139.0" stroke="#d97706" stroke-width="1.8"/>
+<line x1="562.0" y1="52" x2="550" y2="123.03847577293368" stroke="#d97706" stroke-width="1.8"/>
+<line x1="572.8" y1="52" x2="568" y2="116.21224617320372" stroke="#d97706" stroke-width="1.8"/>
+<line x1="587.2" y1="52" x2="592" y2="116.21224617320372" stroke="#d97706" stroke-width="1.8"/>
+<line x1="598.0" y1="52" x2="610" y2="123.03847577293368" stroke="#d97706" stroke-width="1.8"/>
+<line x1="608.8" y1="52" x2="628" y2="139.0" stroke="#d97706" stroke-width="1.8"/>
+<circle cx="580" cy="175" r="60" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<circle cx="580" cy="175" r="48" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="546" cy="128" r="5" fill="#ffffff" stroke="#dc2626" stroke-width="2.5"/>
+<text x="580" y="180" font-size="12" fill="#7c3aed" text-anchor="middle" font-weight="normal">hollowed shell</text>
+<text x="650" y="95" font-size="12" fill="#d97706" text-anchor="start" font-weight="normal">supports</text>
+<text x="580" y="262" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="normal">drain/vent hole near the plate side</text>
+<text x="580" y="278" font-size="11" fill="#475569" text-anchor="middle" font-weight="normal">(usually tilted 20-45° in the slicer)</text>
+</svg>

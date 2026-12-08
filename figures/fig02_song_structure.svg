@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 270" width="740" height="270" role="img" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<defs><marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L10 5 L0 9 z" fill="#0f172a"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L10 5 L0 9 z" fill="#2563eb"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L10 5 L0 9 z" fill="#dc2626"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L10 5 L0 9 z" fill="#16a34a"/></marker><marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L10 5 L0 9 z" fill="#d97706"/></marker></defs>
+<rect width="740" height="270" fill="#ffffff"/>
+<rect x="20" y="150" width="41.75" height="46" rx="4" fill="#cbd5e1" stroke="#475569" stroke-width="1"/>
+<text x="41.875" y="170" font-size="11" fill="#0f172a" text-anchor="middle" font-weight="bold">Intro</text>
+<text x="41.875" y="187" font-size="11" fill="#475569" text-anchor="middle" font-weight="normal">4 bars</text>
+<rect x="63.75" y="150" width="85.5" height="46" rx="4" fill="#dbeafe" stroke="#475569" stroke-width="1"/>
+<text x="107.5" y="170" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="bold">Verse 1</text>
+<text x="107.5" y="187" font-size="11" fill="#475569" text-anchor="middle" font-weight="normal">8 bars</text>
+<rect x="151.25" y="150" width="41.75" height="46" rx="4" fill="#ede9fe" stroke="#475569" stroke-width="1"/>
+<text x="173.125" y="170" font-size="11" fill="#0f172a" text-anchor="middle" font-weight="bold">Pre</text>
+<text x="173.125" y="187" font-size="11" fill="#475569" text-anchor="middle" font-weight="normal">4 bars</text>
+<rect x="195.0" y="150" width="85.5" height="46" rx="4" fill="#fef3c7" stroke="#475569" stroke-width="1"/>
+<text x="238.75" y="170" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="bold">Chorus</text>
+<text x="238.75" y="187" font-size="11" fill="#475569" text-anchor="middle" font-weight="normal">8 bars</text>
+<rect x="282.5" y="150" width="85.5" height="46" rx="4" fill="#dbeafe" stroke="#475569" stroke-width="1"/>
+<text x="326.25" y="170" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="bold">Verse 2</text>
+<text x="326.25" y="187" font-size="11" fill="#475569" text-anchor="middle" font-weight="normal">8 bars</text>
+<rect x="370.0" y="150" width="41.75" height="46" rx="4" fill="#ede9fe" stroke="#475569" stroke-width="1"/>
+<text x="391.875" y="170" font-size="11" fill="#0f172a" text-anchor="middle" font-weight="bold">Pre</text>
+<text x="391.875" y="187" font-size="11" fill="#475569" text-anchor="middle" font-weight="normal">4 bars</text>
+<rect x="413.75" y="150" width="85.5" height="46" rx="4" fill="#fef3c7" stroke="#475569" stroke-width="1"/>
+<text x="457.5" y="170" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="bold">Chorus</text>
+<text x="457.5" y="187" font-size="11" fill="#475569" text-anchor="middle" font-weight="normal">8 bars</text>
+<rect x="501.25" y="150" width="85.5" height="46" rx="4" fill="#dcfce7" stroke="#475569" stroke-width="1"/>
+<text x="545.0" y="170" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="bold">Bridge</text>
+<text x="545.0" y="187" font-size="11" fill="#475569" text-anchor="middle" font-weight="normal">8 bars</text>
+<rect x="588.75" y="150" width="85.5" height="46" rx="4" fill="#fef3c7" stroke="#475569" stroke-width="1"/>
+<text x="632.5" y="170" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="bold">Chorus</text>
+<text x="632.5" y="187" font-size="11" fill="#475569" text-anchor="middle" font-weight="normal">8 bars</text>
+<rect x="676.25" y="150" width="41.75" height="46" rx="4" fill="#cbd5e1" stroke="#475569" stroke-width="1"/>
+<text x="698.125" y="170" font-size="11" fill="#0f172a" text-anchor="middle" font-weight="bold">Outro</text>
+<text x="698.125" y="187" font-size="11" fill="#475569" text-anchor="middle" font-weight="normal">4 bars</text>
+<path d="M 24.0 113.0 L 57.8 113.0 L 67.8 93.0 L 145.2 93.0 L 155.2 73.0 L 189.0 73.0 L 199.0 43.0 L 276.5 43.0 L 286.5 88.0 L 364.0 88.0 L 374.0 73.0 L 407.8 73.0 L 417.8 43.0 L 495.2 43.0 L 505.2 83.0 L 582.8 83.0 L 592.8 43.0 L 670.2 43.0 L 680.2 108.0 L 714.0 108.0" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="20" y="22" font-size="12" fill="#dc2626" text-anchor="start" font-weight="normal">energy</text>
+<line x1="20" y1="212" x2="720" y2="212" stroke="#475569" stroke-width="1"/>
+<line x1="20.0" y1="208" x2="20.0" y2="216" stroke="#475569" stroke-width="1"/>
+<text x="20.0" y="232" font-size="11" fill="#475569" text-anchor="middle" font-weight="normal">0:00</text>
+<line x1="156.71875" y1="208" x2="156.71875" y2="216" stroke="#475569" stroke-width="1"/>
+<text x="156.71875" y="232" font-size="11" fill="#475569" text-anchor="middle" font-weight="normal">0:30</text>
+<line x1="293.4375" y1="208" x2="293.4375" y2="216" stroke="#475569" stroke-width="1"/>
+<text x="293.4375" y="232" font-size="11" fill="#475569" text-anchor="middle" font-weight="normal">1:00</text>
+<line x1="430.15625" y1="208" x2="430.15625" y2="216" stroke="#475569" stroke-width="1"/>
+<text x="430.15625" y="232" font-size="11" fill="#475569" text-anchor="middle" font-weight="normal">1:30</text>
+<line x1="566.875" y1="208" x2="566.875" y2="216" stroke="#475569" stroke-width="1"/>
+<text x="566.875" y="232" font-size="11" fill="#475569" text-anchor="middle" font-weight="normal">2:00</text>
+<line x1="703.59375" y1="208" x2="703.59375" y2="216" stroke="#475569" stroke-width="1"/>
+<text x="703.59375" y="232" font-size="11" fill="#475569" text-anchor="middle" font-weight="normal">2:30</text>
+<text x="370.0" y="254" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="normal">64 bars at 100 BPM in 4/4 = about 2 min 34 s</text>
+</svg>

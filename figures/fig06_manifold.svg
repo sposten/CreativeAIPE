@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 255" width="700" height="255" role="img" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<defs><marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L10 5 L0 9 z" fill="#0f172a"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L10 5 L0 9 z" fill="#2563eb"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L10 5 L0 9 z" fill="#dc2626"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L10 5 L0 9 z" fill="#16a34a"/></marker><marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L10 5 L0 9 z" fill="#d97706"/></marker></defs>
+<rect width="700" height="255" fill="#ffffff"/>
+<polygon points="95,50 160,85 95,120 30,85" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+<polygon points="30,85 95,120 95,200 30,165" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<polygon points="95,120 160,85 160,165 95,200" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<line x1="130" y1="145" x2="155" y2="132" stroke="#16a34a" stroke-width="2.5" marker-end="url(#arr-green)"/>
+<text x="95" y="26" font-size="15" fill="#16a34a" text-anchor="middle" font-weight="bold">watertight</text>
+<text x="95" y="236" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal">every edge shared by 2 faces</text>
+<polygon points="200,85 265,120 265,200 200,165" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<polygon points="265,120 330,85 330,165 265,200" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<polygon points="265,50 330,85 265,120 200,85" fill="none" stroke="#dc2626" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="265" y="26" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">hole</text>
+<text x="265" y="236" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal">open (boundary) edges</text>
+<polygon points="435,50 500,85 435,120 370,85" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+<polygon points="370,85 435,120 435,200 370,165" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<polygon points="435,120 500,85 500,165 435,200" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<polygon points="435,120 435,200 510,225 510,145" fill="#fee2e2" stroke="#dc2626" stroke-width="2" opacity="0.9"/>
+<text x="435" y="26" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">extra fin</text>
+<text x="435" y="236" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal">edge shared by 3 faces</text>
+<polygon points="605,50 670,85 605,120 540,85" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+<polygon points="540,85 605,120 605,200 540,165" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<polygon points="605,120 670,85 670,165 605,200" fill="#fef3c7" stroke="#2563eb" stroke-width="2"/>
+<line x1="640" y1="145" x2="620" y2="155" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arr-red)"/>
+<text x="605" y="26" font-size="15" fill="#d97706" text-anchor="middle" font-weight="bold">flipped face</text>
+<text x="605" y="236" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal">normal points inward</text>
+</svg>
