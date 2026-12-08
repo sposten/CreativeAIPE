@@ -39,10 +39,15 @@
   // Browsers block autoplay with sound, so start the music from a click.
   const audio = document.getElementById("theme");
   const button = document.getElementById("play");
-  button.addEventListener("click", () => {
-    if (audio.paused) { audio.play(); button.textContent = "Pause"; }
-    else { audio.pause(); button.textContent = "Play the theme"; }
+  button.addEventListener("click", async () => {
+    if (audio.paused) {
+      try { await audio.play(); button.textContent = "Pause"; }
+      catch (err) { console.warn("could not play audio:", err); }
+    } else {
+      audio.pause(); button.textContent = "Play the theme";
+    }
   });
+  audio.addEventListener("ended", () => { button.textContent = "Play the theme"; });
   document.getElementById("pip").addEventListener("load", () => console.log("model loaded"));
 </script>
 </body>
