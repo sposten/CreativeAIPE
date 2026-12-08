@@ -920,7 +920,7 @@ flowchart TD
 7. **Find holes and bad edges:** Select > Select All by Trait > Non Manifold. Anything highlighted is a hole edge, an edge shared by too many faces, or a stray vertex. Small holes: Mesh > Clean Up > Fill Holes, or select the boundary loop and press F.
 8. **Reduce polycount:** add a **Decimate** modifier (Collapse, ratio below 1.0) and watch the face count in the Statistics overlay, or a **Remesh** modifier in Voxel mode for printing (it rebuilds a watertight surface but discards UVs and textures).
 9. **Scale and origin:** set the real height in the sidebar's Dimensions, apply scale again, then place the origin at the bottom center (put the 3D cursor there and use Object > Set Origin > Origin to 3D Cursor) and move the object to the world origin.
-10. **Export:** File > Export > glTF 2.0 (choose glTF Binary .glb) for web and Godot; FBX for other engines; STL or 3MF for printing.
+10. **Export:** File > Export > glTF 2.0 (choose glTF Binary .glb) for web and Godot; FBX for other engines; STL for printing (or 3MF after installing a 3MF extension from Edit > Preferences > Get Extensions, or by saving 3MF from your slicer).
 
 ![Four isometric cubes: watertight with every edge shared by two faces, a hole with open edges, an extra fin making an edge shared by three faces, and a flipped face with its normal pointing inward](figures/fig06_manifold.svg)
 
@@ -1330,7 +1330,7 @@ The report flags two separate shells where she expected one, and the fragment sh
 **Two exports from one .blend:**
 
 - For the **web**: decimated to about 40,000 triangles with a Decimate modifier, textures resized to 2K, exported as GLB with Draco compression. The file shrinks from 28 MB to about 3 MB.
-- For **printing**: full detail, voxel-remeshed into one watertight solid (texture doesn't matter for a single-color print), bottom bisected flat, exported as STL at 80 mm (and 3MF, which keeps the units).
+- For **printing**: full detail, voxel-remeshed into one watertight solid (texture doesn't matter for a single-color print), bottom bisected flat, exported as STL at 80 mm (or 3MF via a Blender 3MF extension, which keeps the units).
 
 **What she'd tell you:** "The floating bit would have printed as a little spaghetti mess, and the handle would have snapped. The report took one second and caught both."
 
