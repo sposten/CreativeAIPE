@@ -912,7 +912,7 @@ flowchart TD
 #### The steps in the Blender interface (5.x)
 
 1. **Import:** File > Import > glTF 2.0 (or FBX, OBJ, STL). Look at the Outliner: generators often include an empty parent object, several mesh pieces, sometimes a camera.
-2. **Join:** select all mesh pieces, Object > Join (Ctrl+J) if they should be one object. Delete empties you don't need.
+2. **Unparent and join:** select all mesh pieces, clear any parent empties while keeping transforms (**Object > Parent > Clear and Keep Transformation**, Alt+P), then **Object > Join** (Ctrl+J) if they should be one object. Now delete empties you don't need.
 3. **Apply transforms:** Object > Apply > All Transforms (Ctrl+A). The object's scale should now read 1.0 in the sidebar (N > Item).
 4. **Merge duplicate vertices:** Tab into Edit Mode, select all (A), Mesh > Clean Up > Merge by Distance. Generators and format conversions often split vertices along UV seams; merging reconnects the surface (UVs survive).
 5. **Fix normals:** still in Edit Mode, Mesh > Normals > Recalculate Outside (Shift+N). Turn on Overlays > Face Orientation: in Blender 4.4+, outward faces keep their normal color and only inward faces turn red (older versions tinted outward faces blue). A red patch on the outside is a flipped face.
@@ -930,7 +930,7 @@ For printing, the free **3D Print Toolbox** extension (install it from Blender's
 
 #### The same pipeline as a script
 
-`code/cleanup.py` in this guide's repository does steps 1–6, 8 and 9 and prints a health report, so you can process every candidate model the same way. Here it is on the stand-in model from Section 6, a 37×-oversized robot with a flipped foot, floating far from the origin:
+`code/cleanup.py` in this guide's repository does steps 1–5 and 8–10 and prints a health report (flagging any loose geometry or non-manifold edges from steps 6–7 for you to inspect), so you can process every candidate model the same way. Here it is on the stand-in model from Section 6, a 37×-oversized robot with a flipped foot, floating far from the origin:
 
 ```bash
 blender -b --factory-startup --python code/cleanup.py -- \

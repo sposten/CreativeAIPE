@@ -45,12 +45,14 @@ meshes = [o for o in bpy.context.scene.objects if o.type == "MESH"]
 if not meshes:
     sys.exit("no mesh objects in the file")
 
-# 2. Join every mesh into one object and apply its transforms
+# 2. Detach meshes from any parent empties while keeping their world transforms,
+#    join every mesh into one object, drop non-mesh leftovers, and apply transforms
 #    (so "scale 37" becomes real vertex positions, not a hidden multiplier).
 bpy.ops.object.select_all(action="DESELECT")
 for o in meshes:
     o.select_set(True)
 bpy.context.view_layer.objects.active = meshes[0]
+bpy.ops.object.parent_clear(type="CLEAR_KEEP_TRANSFORM")
 if len(meshes) > 1:
     bpy.ops.object.join()
 obj = bpy.context.active_object
