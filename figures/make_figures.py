@@ -310,9 +310,9 @@ def fig_printing():
         body.append(line(sx, 160, sx, bed_y - 2, AMBER, 2, dash="3 3"))
     body.append(text(fx + 268, 128, "overhang", 12, RED))
     body.append(text(fx + 268, 275, "supports", 12, AMBER))
-    # a 45-degree slope that prints fine without support
-    body.append(f'<polygon points="12,{bed_y - 2} 92,{bed_y - 2} 92,{bed_y - 82}" fill="{GREEN_SOFT}" stroke="{GREEN}" stroke-width="1.5"/>')
-    body.append(text(12, 132, "slopes up to ~45°", 11, GREEN, "start"))
+    # a 45-degree outward overhang that prints fine without support
+    body.append(f'<polygon points="72,{bed_y - 2} 92,{bed_y - 2} 92,{bed_y - 62} 12,{bed_y - 62}" fill="{GREEN_SOFT}" stroke="{GREEN}" stroke-width="1.5"/>')
+    body.append(text(12, 132, "overhangs to ~45°", 11, GREEN, "start"))
     body.append(text(12, 146, "print without", 11, GREEN, "start"))
     body.append(text(12, 160, "supports", 11, GREEN, "start"))
     body.append(f'<circle cx="{fx + 170}" cy="160" r="58" fill="none" stroke="{BLUE}" stroke-width="1" stroke-dasharray="3 3"/>')

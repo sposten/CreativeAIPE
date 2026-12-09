@@ -15,8 +15,8 @@
 <line x1="352" y1="160" x2="352" y2="248" stroke="#d97706" stroke-width="2" stroke-dasharray="3 3"/>
 <text x="328" y="128" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="normal">overhang</text>
 <text x="328" y="275" font-size="12" fill="#d97706" text-anchor="middle" font-weight="normal">supports</text>
-<polygon points="12,248 92,248 92,168" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
-<text x="12" y="132" font-size="11" fill="#16a34a" text-anchor="start" font-weight="normal">slopes up to ~45°</text>
+<polygon points="72,248 92,248 92,188 12,188" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="12" y="132" font-size="11" fill="#16a34a" text-anchor="start" font-weight="normal">overhangs to ~45°</text>
 <text x="12" y="146" font-size="11" fill="#16a34a" text-anchor="start" font-weight="normal">print without</text>
 <text x="12" y="160" font-size="11" fill="#16a34a" text-anchor="start" font-weight="normal">supports</text>
 <circle cx="230" cy="160" r="58" fill="none" stroke="#2563eb" stroke-width="1" stroke-dasharray="3 3"/>
