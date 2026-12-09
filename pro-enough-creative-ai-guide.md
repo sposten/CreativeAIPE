@@ -1898,8 +1898,8 @@ Print this section and keep it next to your keyboard. Section numbers point back
 - **DAW (Digital Audio Workstation):** Software for recording, editing and mixing audio, such as REAPER or GarageBand.
 - **dBTP (decibels True Peak):** A measurement of a signal's actual peak level, including peaks between samples.
 - **DDEX (Digital Data Exchange):** The music industry's metadata standard, which now includes AI-disclosure fields.
-- **De-esser:** An audio effect that reduces harsh "s" sounds.
 - **Decimate:** Reducing a mesh's polygon count; also Blender's modifier for it.
+- **De-esser:** An audio effect that reduces harsh "s" sounds.
 - **Diffusion model:** A generator that creates output by removing noise step by step, guided by a prompt.
 - **Distributor:** A service that delivers your music to streaming platforms (DistroKid, TuneCore, CD Baby and others).
 - **DistroKid:** A music distributor.
@@ -2030,19 +2030,19 @@ Print this section and keep it next to your keyboard. Section numbers point back
 - **Resin printing:** 3D printing by curing liquid photopolymer with light.
 - **RIAA (Recording Industry Association of America):** The US record industry trade group that coordinated the 2024 lawsuits against Suno and Udio.
 - **Rig:** A skeleton plus skin weights that lets a mesh be animated.
-- **Rigify:** Blender's bundled add-on for generating character rigs.
 - **Right of publicity:** Legal protection of a person's name, likeness and (in many places) voice.
+- **Rigify:** Blender's bundled add-on for generating character rigs.
 - **Roughness map:** A texture describing how matte or glossy a surface is.
 - **Runway:** A company offering AI video generation and editing.
 
 ### S
 
+- **Sampling:** Reusing a piece of existing audio (a riff, a beat) as material for new music; only sample what you have rights to.
 - **Seam (UV):** Where a 3D surface is cut to flatten it into UV space.
 - **Seam jump:** The step between a loop's last and first samples; a large one clicks.
-- **Section tags:** Bracketed labels like `[Chorus]` in Suno's lyrics field.
 - **Section edit (Suno):** Changing one section of a song with a plain-language instruction while keeping the rest (v6).
+- **Section tags:** Bracketed labels like `[Chorus]` in Suno's lyrics field.
 - **Seed:** The number that sets a generation's random starting point.
-- **Sampling:** Reusing a piece of existing audio (a riff, a beat) as material for new music; only sample what you have rights to.
 - **Shell:** A connected piece of a mesh; a model may contain several.
 - **Simple mode (Suno):** The mode that takes a single description and writes lyrics for you.
 - **Skin weights:** How strongly each vertex follows each bone of a rig.
@@ -2092,9 +2092,9 @@ Print this section and keep it next to your keyboard. Section numbers point back
 ### W
 
 - **Watermark / metadata (audio):** Information a tool embeds in output files to identify their origin; Suno's terms forbid removing it.
+- **WebP:** A compact web image format, good for poster images.
 - **Weights:** The learned numbers inside a neural network.
 - **Weirdness (Suno):** A slider controlling how far generations stray from typical results.
-- **WebP:** A compact web image format, good for poster images.
 
 ### Y
 
